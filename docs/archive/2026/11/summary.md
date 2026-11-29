@@ -11,40 +11,40 @@ title: 📊 November 2026 Summary
 
 ## 📈 Overview
 
-- **Total Days**: 28
-- **Total Articles**: 1764
-- **Average Articles per Day**: 63
+- **Total Days**: 29
+- **Total Articles**: 1824
+- **Average Articles per Day**: 62
 
 ## 📊 Category Breakdown
 
-### 💻 Coding & Development
-
-- **Articles**: 549
-- **Sources**: CSS-Tricks, Dev.to, GitHub Trending, Stack Overflow Blog
-
 ### 🔬 Technology & AI
 
-- **Articles**: 545
+- **Articles**: 565
 - **Sources**: Hacker News (Top), MIT Technology Review AI, TechCrunch, The Verge
+
+### 💻 Coding & Development
+
+- **Articles**: 564
+- **Sources**: CSS-Tricks, Dev.to, GitHub Trending, Stack Overflow Blog
 
 ### 🌍 World News
 
-- **Articles**: 225
+- **Articles**: 235
 - **Sources**: BBC News, CNN Top Stories
 
 ### 💼 Business & Finance
 
-- **Articles**: 195
+- **Articles**: 200
 - **Sources**: CNN Top Stories, Financial Times
 
 ### 🏥 Health
 
-- **Articles**: 140
+- **Articles**: 145
 - **Sources**: WHO News
 
 ### 🔭 Science
 
-- **Articles**: 110
+- **Articles**: 115
 - **Sources**: NASA Breaking News
 
 ## 📅 Daily Summaries
@@ -340,7 +340,7 @@ title: 📊 November 2026 Summary
 - 🏥 Health: 5 articles
 - 🔭 Science: 5 articles
 
-### [2026-11-28](../../../2026-11-28.html) - Saturday
+### [2026-11-28](2026-11-28.html) - Saturday
 
 **60 articles** collected from:
 
@@ -348,6 +348,17 @@ title: 📊 November 2026 Summary
 - 💻 Coding & Development: 15 articles
 - 💼 Business & Finance: 10 articles
 - 🌍 World News: 5 articles
+- 🏥 Health: 5 articles
+- 🔭 Science: 5 articles
+
+### [2026-11-29](../../../2026-11-29.html) - Sunday
+
+**60 articles** collected from:
+
+- 🔬 Technology & AI: 20 articles
+- 💻 Coding & Development: 15 articles
+- 💼 Business & Finance: 5 articles
+- 🌍 World News: 10 articles
 - 🏥 Health: 5 articles
 - 🔭 Science: 5 articles
 
