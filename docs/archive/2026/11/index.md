@@ -11,7 +11,7 @@ title: 📰 November 2026 Archive
 
 ## 📅 Digests
 
-- [2026-11-30](../../../2026-11-30.html) - Monday
+- [2026-11-30](../12/2026-11-30.html) - Monday
 - [2026-11-29](2026-11-29.html) - Sunday
 - [2026-11-28](2026-11-28.html) - Saturday
 - [2026-11-27](2026-11-27.html) - Friday

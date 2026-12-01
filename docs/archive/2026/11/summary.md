@@ -362,7 +362,7 @@ title: 📊 November 2026 Summary
 - 🏥 Health: 5 articles
 - 🔭 Science: 5 articles
 
-### [2026-11-30](../../../2026-11-30.html) - Monday
+### [2026-11-30](../12/2026-11-30.html) - Monday
 
 **65 articles** collected from:
 
