@@ -11,40 +11,40 @@ title: 📊 December 2026 Summary
 
 ## 📈 Overview
 
-- **Total Days**: 29
-- **Total Articles**: 1840
+- **Total Days**: 30
+- **Total Articles**: 1900
 - **Average Articles per Day**: 63
 
 ## 📊 Category Breakdown
 
 ### 🔬 Technology & AI
 
-- **Articles**: 580
+- **Articles**: 600
 - **Sources**: Hacker News (Top), MIT Technology Review AI, TechCrunch, The Verge
 
 ### 💻 Coding & Development
 
-- **Articles**: 555
+- **Articles**: 570
 - **Sources**: CSS-Tricks, Dev.to, GitHub Trending, Stack Overflow Blog
 
 ### 🌍 World News
 
-- **Articles**: 225
+- **Articles**: 230
 - **Sources**: BBC News, CNN Top Stories
 
 ### 💼 Business & Finance
 
-- **Articles**: 210
+- **Articles**: 220
 - **Sources**: CNN Top Stories, Financial Times
 
 ### 🏥 Health
 
-- **Articles**: 135
+- **Articles**: 140
 - **Sources**: WHO News
 
 ### 🔭 Science
 
-- **Articles**: 135
+- **Articles**: 140
 - **Sources**: NASA Breaking News
 
 ## 📅 Daily Summaries
@@ -353,12 +353,23 @@ title: 📊 December 2026 Summary
 - 🏥 Health: 5 articles
 - 🔭 Science: 5 articles
 
-### [2026-12-29](../../../2026-12-29.html) - Tuesday
+### [2026-12-29](2026-12-29.html) - Tuesday
 
 **65 articles** collected from:
 
 - 🔬 Technology & AI: 20 articles
 - 💻 Coding & Development: 20 articles
+- 💼 Business & Finance: 10 articles
+- 🌍 World News: 5 articles
+- 🏥 Health: 5 articles
+- 🔭 Science: 5 articles
+
+### [2026-12-30](../../../2026-12-30.html) - Wednesday
+
+**60 articles** collected from:
+
+- 🔬 Technology & AI: 20 articles
+- 💻 Coding & Development: 15 articles
 - 💼 Business & Finance: 10 articles
 - 🌍 World News: 5 articles
 - 🏥 Health: 5 articles

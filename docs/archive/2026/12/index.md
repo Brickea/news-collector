@@ -11,7 +11,8 @@ title: 📰 December 2026 Archive
 
 ## 📅 Digests
 
-- [2026-12-29](../../../2026-12-29.html) - Tuesday
+- [2026-12-30](../../../2026-12-30.html) - Wednesday
+- [2026-12-29](2026-12-29.html) - Tuesday
 - [2026-12-28](2026-12-28.html) - Monday
 - [2026-12-27](2026-12-27.html) - Sunday
 - [2026-12-26](2026-12-26.html) - Saturday
