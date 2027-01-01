@@ -11,6 +11,7 @@ title: 📊 News Summaries
 
 ## 📅 Available Summaries
 
+- [January 2027](../2027/01/summary.html) - 1 digests
 - [December 2026](../2026/12/summary.html) - 31 digests
 - [November 2026](../2026/11/summary.html) - 30 digests
 - [October 2026](../2026/10/summary.html) - 31 digests

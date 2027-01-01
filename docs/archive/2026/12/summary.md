@@ -375,7 +375,7 @@ title: 📊 December 2026 Summary
 - 🏥 Health: 5 articles
 - 🔭 Science: 5 articles
 
-### [2026-12-31](../../../2026-12-31.html) - Thursday
+### [2026-12-31](../../2027/01/2026-12-31.html) - Thursday
 
 **65 articles** collected from:
 
