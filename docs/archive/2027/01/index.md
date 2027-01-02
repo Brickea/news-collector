@@ -11,7 +11,8 @@ title: 📰 January 2027 Archive
 
 ## 📅 Digests
 
-- [2027-01-01](../../../2027-01-01.html) - Friday
+- [2027-01-02](../../../2027-01-02.html) - Saturday
+- [2027-01-01](2027-01-01.html) - Friday
 
 ---
 

@@ -11,45 +11,45 @@ title: 📊 January 2027 Summary
 
 ## 📈 Overview
 
-- **Total Days**: 1
-- **Total Articles**: 65
+- **Total Days**: 2
+- **Total Articles**: 130
 - **Average Articles per Day**: 65
 
 ## 📊 Category Breakdown
 
 ### 🔬 Technology & AI
 
-- **Articles**: 20
+- **Articles**: 40
 - **Sources**: Hacker News (Top), MIT Technology Review AI, TechCrunch, The Verge
 
 ### 💻 Coding & Development
 
-- **Articles**: 20
+- **Articles**: 40
 - **Sources**: CSS-Tricks, Dev.to, GitHub Trending, Stack Overflow Blog
 
 ### 💼 Business & Finance
 
-- **Articles**: 10
+- **Articles**: 15
 - **Sources**: CNN Top Stories, Financial Times
 
 ### 🌍 World News
 
-- **Articles**: 5
-- **Sources**: BBC News
+- **Articles**: 15
+- **Sources**: BBC News, CNN Top Stories
 
 ### 🏥 Health
 
-- **Articles**: 5
+- **Articles**: 10
 - **Sources**: WHO News
 
 ### 🔭 Science
 
-- **Articles**: 5
+- **Articles**: 10
 - **Sources**: NASA Breaking News
 
 ## 📅 Daily Summaries
 
-### [2027-01-01](../../../2027-01-01.html) - Friday
+### [2027-01-01](2027-01-01.html) - Friday
 
 **65 articles** collected from:
 
@@ -57,6 +57,17 @@ title: 📊 January 2027 Summary
 - 💻 Coding & Development: 20 articles
 - 💼 Business & Finance: 10 articles
 - 🌍 World News: 5 articles
+- 🏥 Health: 5 articles
+- 🔭 Science: 5 articles
+
+### [2027-01-02](../../../2027-01-02.html) - Saturday
+
+**65 articles** collected from:
+
+- 🔬 Technology & AI: 20 articles
+- 💻 Coding & Development: 20 articles
+- 💼 Business & Finance: 5 articles
+- 🌍 World News: 10 articles
 - 🏥 Health: 5 articles
 - 🔭 Science: 5 articles
 

@@ -11,7 +11,7 @@ title: 📰 News Archive
 
 ## 📚 Archive by Period
 
-- [January 2027](2027/01/) - 1 digest
+- [January 2027](2027/01/) - 2 digests
 - [December 2026](2026/12/) - 31 digests
 - [November 2026](2026/11/) - 30 digests
 - [October 2026](2026/10/) - 31 digests
